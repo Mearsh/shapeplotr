@@ -6,4 +6,4 @@ Harriet V Mears, May 2025
 Additional python scripts for making pairwise alignments and extracting defined regions and sample bash scripts for running everything
 (some features still in development)
 
-[shapeplotr_readme.txt](https://github.com/user-attachments/files/20492734/shapeplotr_readme.txt)
+See: shapeplotr_readme.txt
